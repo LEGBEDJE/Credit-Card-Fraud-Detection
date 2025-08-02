@@ -59,7 +59,7 @@ Credit-Card-Fraud-Detection/
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/your-username/Credit-Card-Fraud-Detection.git
+    https://github.com/LEGBEDJE/Credit-Card-Fraud-Detection
     cd Credit-Card-Fraud-Detection
     ```
 
